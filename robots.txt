@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ▼ 배포 후 실제 주소로 바꿔 주세요
+Sitemap: https://kedsok010-cloud.github.io/fin-calc-2027/sitemap.xml
